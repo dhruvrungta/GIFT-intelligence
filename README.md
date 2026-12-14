@@ -10,6 +10,8 @@
 
 ### [Open the live tool →](https://claude.ai/artifact/GM2DdCrd3KADoEzX9SzuV1)
 
+Live tool: https://claude.ai/artifact/GM2DdCrd3KADoEzX9SzuV1
+
 ![Market Overview](docs/screenshots/overview.png)
 
 ## The question it answers
