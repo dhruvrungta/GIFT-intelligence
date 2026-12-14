@@ -19,7 +19,25 @@ function use<T>(name: string): Promise<T | null> {
 
 let samplePromise: Promise<SampleFn | null> | null = null;
 let downloadsPromise: Promise<Downloads | null> | null = null;
-export const getSample = () => (samplePromise ??= use<SampleFn>("sample"));
+/** The host can take up to a minute to answer for a viewer who is not the owner, so wait that long before giving up. */
+export const SAMPLE_WAIT_MS = 75000;
+export type SampleStatus = "checking" | "ready" | "absent";
+let sampleStatus: SampleStatus = "checking";
+const sampleListeners = new Set<() => void>();
+export const getSampleStatus = () => sampleStatus;
+export const onSampleStatus = (fn: () => void) => { sampleListeners.add(fn); return () => { sampleListeners.delete(fn); }; };
+const setSampleStatus = (v: SampleStatus) => { sampleStatus = v; sampleListeners.forEach((f) => f()); };
+export const getSample = () => {
+  if (!samplePromise) {
+    setSampleStatus("checking");
+    samplePromise = Promise.race([use<SampleFn>("sample"), new Promise<null>((r) => setTimeout(() => r(null), SAMPLE_WAIT_MS))]).then((v) => {
+      setSampleStatus(v ? "ready" : "absent");
+      if (!v) samplePromise = null; // allow a later retry instead of caching the miss
+      return v;
+    });
+  }
+  return samplePromise;
+};
 export const getDownloads = () => (downloadsPromise ??= use<Downloads>("downloads"));
 
 /**

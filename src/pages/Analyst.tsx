@@ -1,9 +1,9 @@
-import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { Bookmark, Bot, Copy, Download, ExternalLink, FileUp, MessageSquare, Plus, Send, Square, Trash2, X } from "lucide-react";
 import { ask, SUGGESTED, type Upload } from "../lib/analyst";
 import { FUND_BY_ID } from "../lib/data";
 import { fmtDate, safeUrl, host } from "../lib/format";
-import { saveFile } from "../lib/platform";
+import { getSample, getSampleStatus, onSampleStatus, saveFile } from "../lib/platform";
 import { actions, uid, useStore, type ChatCitation, type ChatMsg } from "../lib/store";
 import { FundPicker } from "./Compare";
 import { Callout, cx, Tabs, Tip, useToast } from "../components/ui";
@@ -38,6 +38,18 @@ function Rich({ text, onCite, valid }: { text: string; onCite: (id: string) => v
   );
 }
 
+function AnalystStatus({ status, declined, onRetry }: { status: "checking" | "ready" | "absent"; declined: boolean; onRetry: () => void }) {
+  if (declined) return <Callout tone="warn" title="Permission declined">The analyst runs on your own Claude account and needs your permission. Reload the page and accept the prompt when you ask your next question.</Callout>;
+  if (status === "checking") return <Callout tone="info" title="Connecting to Claude">This can take up to a minute the first time. You can type your question now; it will be sent once the connection is ready.</Callout>;
+  if (status === "ready") return <p className="text-xs text-mute">Connected. Your first question will ask permission to use your Claude account; accept it to get an answer.</p>;
+  return (
+    <Callout tone="warn" title="Analyst not available in this view">
+      The analyst runs on the viewer's own Claude account, and this view does not give the page access to it. Claude allows that only for some signed-in viewers, such as the page's owner, and not through a public link, in a downloaded copy or in a locally run build. Every other screen works without it, and every fact it would cite is on the fund pages and in Sources.
+      <div className="mt-2"><button className="btn btn-sm" onClick={onRetry}>Try again</button></div>
+    </Callout>
+  );
+}
+
 export default function Analyst() {
   const history = useStore((s) => s.analystHistory);
   const savedAnswers = useStore((s) => s.analystSaved);
@@ -55,7 +67,9 @@ export default function Analyst() {
   const [uploads, setUploads] = useState<Upload[]>([]);
   const [focus, setFocus] = useState<string | null>(null);
   const [leftTab, setLeftTab] = useState<"history" | "saved" | "context">("context");
-  const [unavailable, setUnavailable] = useState(false);
+  const [declined, setDeclined] = useState(false);
+  const status = useSyncExternalStore(onSampleStatus, getSampleStatus);
+  useEffect(() => { void getSample(); }, []);
   const abort = useRef<AbortController | null>(null);
   const endRef = useRef<HTMLDivElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
@@ -83,9 +97,9 @@ export default function Analyst() {
       setFocus(null);
     } catch (e) {
       const err = e as { code?: string; message?: string };
-      if (err.code === "unavailable" || err.code === "not_granted") setUnavailable(true);
-      const msg = err.code === "unavailable" ? "The AI analyst is not available in this view. It runs when the page is opened on claude.ai by its owner or a signed-in viewer."
-        : err.code === "not_granted" ? "Permission to ask Claude was declined."
+      if (err.code === "not_granted") setDeclined(true);
+      const msg = err.code === "unavailable" ? "Claude is not available in this view. The analyst works for some signed-in viewers on claude.ai, such as the page owner, but not through a public link. Every other screen works without it."
+        : err.code === "not_granted" ? "Permission to use your Claude account was not given, so the analyst cannot answer. Reload the page and accept the prompt on your next question to try again."
         : err.code === "rate_limited" ? "Too many requests. Wait a minute and try again."
         : (err as { name?: string }).name === "AbortError" || ac.signal.aborted ? "Stopped."
         : `The request failed: ${err.message ?? "unknown error"}.`;
@@ -195,7 +209,7 @@ export default function Analyst() {
               <div className="pt-6">
                 <h2 className="text-lg font-semibold">Ask about GIFT IFSC funds</h2>
                 <p className="text-sm text-mute mt-1">The analyst looks up the research dataset through tools and cites a source for every fact. If something is not public, it says so.</p>
-                {unavailable && <div className="mt-3"><Callout tone="warn" title="Analyst unavailable">This view cannot reach Claude. Open the page on claude.ai, or use the fund pages and research notes, which work everywhere.</Callout></div>}
+                <div className="mt-3"><AnalystStatus status={status} declined={declined} onRetry={() => void getSample()} /></div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-5">
                   {SUGGESTED.map((s) => <button key={s} className="text-left rounded-lg border border-line bg-card px-3 py-2.5 text-sm hover:border-faint hover:bg-hover" onClick={() => send(s)}>{s}</button>)}
                 </div>

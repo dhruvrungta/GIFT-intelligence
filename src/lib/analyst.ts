@@ -154,7 +154,7 @@ ${selected.length ? `The user selected these funds as context (ids): ${selected.
 ${uploads.length ? `User uploads available: ${uploads.map((u) => `${u.id} = ${u.name}`).join("; ")}.` : ""}`;
 
 export async function ask(history: ChatMsg[], selected: string[], uploads: Upload[], onText: (t: string) => void, signal: AbortSignal) {
-  const sample = await Promise.race([getSample(), new Promise<null>((r) => setTimeout(() => r(null), 8000))]);
+  const sample = await getSample();
   if (!sample) throw Object.assign(new Error("unavailable"), { code: "unavailable" });
   const ledger = new SourceLedger();
   uploads.forEach((u) => ledger.map.set(u.id, { id: u.id, title: u.name, url: null, type: "User upload", date: null, retrieved: new Date().toISOString().slice(0, 10), verification: "user-provided", excerpts: [u.text.slice(0, 280)], page: "n/a" }));
