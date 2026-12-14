@@ -54,8 +54,8 @@ Verification labels: **Verified** (manager document or IFSCA register), **Unveri
 Requires Node.js 20+ (CI uses 22). Python 3 is only needed to rebuild the dataset.
 
 ```bash
-git clone https://github.com/dhruvrungta/gift-intelligence.git
-cd gift-intelligence
+git clone https://github.com/dhruvrungta/GIFT-intelligence.git
+cd GIFT-intelligence
 npm install
 npm run dev            # open the local URL Vite prints (usually http://localhost:5173)
 npm test               # 28 tests (metrics, data integrity, analyst tools, scoring engine)
