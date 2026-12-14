@@ -1,0 +1,2047 @@
+{
+ "asOf": "2026-12-10",
+ "methodologyVersion": "1.0",
+ "universe": {
+  "registerEntries": 736,
+  "researched": 75,
+  "retailSchemes": 23
+ },
+ "funds": [
+  {
+   "id": "ppsp",
+   "name": "Parag Parikh IFSC S&P 500 FoF",
+   "manager": "PPFAS",
+   "fme": "PPFAS Alternate Asset Managers IFSC Private Limited",
+   "category": "Retail scheme",
+   "strategy": "Passive S&P 500 via UCITS ETFs",
+   "geography": "US large cap",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 500",
+   "feesText": "TER 0.35% + underlying ETF; no exit load",
+   "liquidityText": "Daily; no lock-in",
+   "performanceText": "6M -0.66% | since launch +10.12% (Mar-26) | vol 14.7%",
+   "terAllIn": 0.42,
+   "terBasis": "0.35% fund TER (secondary) + ~0.07% underlying ETF (assumed)",
+   "minUSD": 500,
+   "ret6m": -0.66,
+   "retSI": 10.12,
+   "siStart": "2026-03-20",
+   "ret1y": null,
+   "vol": 14.67,
+   "aumUSDm": 36.0,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "Nil",
+   "inception": "20-Mar-2026 (secondary: giftcityfunds.co.in)",
+   "benchmark": "S&P 500 Net TRI",
+   "taxNote": "Purchase at long-term post-tax NAV; redemption at long-term post-tax NAV if held >2 years, short-term post-tax NAV if <2 years (fund-level tax)",
+   "scores": {
+    "ret": 7,
+    "cost": 8.5,
+    "tax": 8.5,
+    "acc": 10,
+    "mgr": 8,
+    "fitRetail": 8,
+    "fitInstitutional": 4
+   },
+   "rationale": {
+    "ret": "+10.1% in USD since launch (20-Mar-26) with 14.7% volatility; tracks an index with a decades-long record. Short own history keeps the score at 7.",
+    "cost": "About 0.42% all-in (0.35% TER from a secondary source plus an assumed 0.07% underlying ETF), the lowest in the outbound universe; no exit load.",
+    "tax": "Holds Irish UCITS ETFs: no US estate-tax exposure, 15% US dividend withholding inside the ETF, and gains taxed once at fund level (14.95% after 24 months).",
+    "acc": "USD 500 minimum, daily dealing, no lock-in and no exit load: the most accessible scheme in the universe.",
+    "mgr": "PPFAS has a strong domestic franchise and disclosure record; USD 36m AUM after nine months.",
+    "fit": "Core US large-cap exposure that most India-heavy portfolios lack. For a family office it adds little over buying a UCITS ETF directly at 0.07%."
+   },
+   "dataGaps": "TER from secondary source (giftcityfunds.co.in)",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://gift.ppfas.com/product/outbound/parag_parikh_ifsc_s&p_500_fof/"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://giftcityfunds.co.in/ (secondary); official NAV history https://gift.ppfas.com/product/outbound/parag_parikh_ifsc_s&p_500_fof/nav-history/"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://gift.ppfas.com/product/outbound/parag_parikh_ifsc_s&p_500_fof/"
+    },
+    {
+     "field": "Documents",
+     "ref": "Offer document https://gift.ppfas.com/product/outbound/parag_parikh_ifsc_s%26p_500_fof/PPISP500_Offer_Document.pdf; valuation policy; taxation note https://s3.ap-south-1.amazonaws.com/gift.ppfas.com.media/documents/outbound_taxation_0.pdf"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://www.giftcity360.com/funds (secondary, data as of 11-Dec-2026)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "ppnd",
+   "name": "Parag Parikh IFSC Nasdaq 100 FoF",
+   "manager": "PPFAS",
+   "fme": "PPFAS Alternate Asset Managers IFSC Private Ltd",
+   "category": "Retail scheme",
+   "strategy": "Passive Nasdaq-100 via ETF",
+   "geography": "US large-cap growth/tech",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 500",
+   "feesText": "TER not published (assumed ~ S&P sister fund); no exit load",
+   "liquidityText": "Daily; no lock-in",
+   "performanceText": "6M -6.95% | since launch +9.42% (Mar-26) | vol 23.9%",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 500,
+   "ret6m": -6.95,
+   "retSI": 9.42,
+   "siStart": "2026-03-20",
+   "ret1y": null,
+   "vol": 23.89,
+   "aumUSDm": 53.4,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "Nil",
+   "inception": "20-Mar-2026 (secondary: giftcityfunds.co.in)",
+   "benchmark": "Nasdaq-100 Index",
+   "taxNote": "Fund-level taxation in IFSC; LRS/TCS applies to resident remittances",
+   "scores": {
+    "ret": 6,
+    "cost": 8,
+    "tax": 8.5,
+    "acc": 10,
+    "mgr": 8,
+    "fitRetail": 6,
+    "fitInstitutional": 3
+   },
+   "rationale": {
+    "ret": "+9.4% since launch but -7.0% over six months, with volatility of 23.9% (1.6x the S&P 500 fund).",
+    "cost": "TER is not published; scored on the assumption that it matches the sister S&P 500 fund (about 0.45% all-in). Flagged as a data gap.",
+    "tax": "Same structure as the S&P 500 FoF: UCITS underlying, estate-tax-free, fund-level LTCG of 14.95% after 24 months.",
+    "acc": "USD 500 minimum, daily dealing, no exit load.",
+    "mgr": "PPFAS; at USD 53m it is the largest PPFAS outbound scheme.",
+    "fit": "Concentrated mega-cap technology that overlaps heavily with the S&P 500's top holdings, so it diversifies less."
+   },
+   "dataGaps": "TER not public",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://gift.ppfas.com/product/outbound/parag_parikh_ifsc_nasdaq_100_fof/"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://giftcityfunds.co.in/ (secondary)"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://gift.ppfas.com/product/outbound/parag_parikh_ifsc_nasdaq_100_fof/"
+    },
+    {
+     "field": "Documents",
+     "ref": "Product page; offer document (gift.ppfas.com)"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://www.giftcity360.com/funds (secondary, data as of 11-Dec-2026)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "hdm",
+   "name": "HDFC International - Developed Markets Equity",
+   "manager": "HDFC AMC International (IFSC)",
+   "fme": "HDFC AMC International (IFSC) Limited",
+   "category": "Retail scheme",
+   "strategy": "Passive MSCI World via UBS UCITS ETF",
+   "geography": "Developed markets (US 72%)",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 5,000",
+   "feesText": "1.00% (Class B) + ETF TER",
+   "liquidityText": "Daily; exit 2% <1y, 1% 1-2y",
+   "performanceText": "Since launch -6.52% (Aug-26, 3.5 months only)",
+   "terAllIn": 1.06,
+   "terBasis": "1.00% Class B + ~0.06% underlying ETF",
+   "minUSD": 5000,
+   "ret6m": null,
+   "retSI": -6.52,
+   "siStart": "2026-08-27",
+   "ret1y": null,
+   "vol": 15.05,
+   "aumUSDm": null,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "2% <1y; 1% 1-2y",
+   "inception": "27-Aug-2026 (secondary: giftcityfunds.co.in)",
+   "benchmark": "MSCI World Total Return Net",
+   "taxNote": "Fund-level taxation; redemption at long-term post-tax NAV if held >24 months else short-term post-tax NAV",
+   "scores": {
+    "ret": 5,
+    "cost": 5.5,
+    "tax": 8.5,
+    "acc": 7,
+    "mgr": 7.5,
+    "fitRetail": 8.5,
+    "fitInstitutional": 4
+   },
+   "rationale": {
+    "ret": "Only 3.5 months of history (-6.5% since 27-Aug-26); the MSCI World index itself has a long record. Too young to score above 5.",
+    "cost": "About 1.06% all-in for a passive product (1.00% Class B plus the underlying ETF), roughly 2.5x the PPFAS fund; 2% exit load in year one.",
+    "tax": "Fund of a UCITS ETF: estate-tax-free, 15% dividend withholding, fund-level LTCG 14.95% after 24 months.",
+    "acc": "USD 5,000 minimum and daily dealing, but 2% exit load in year one and 1% in year two.",
+    "mgr": "HDFC AMC is India's largest asset-management group; this IFSC fund is new and discloses index look-through holdings.",
+    "fit": "Broadest developed-market exposure in the universe (adds Japan, UK and Europe to the US), a useful core diversifier."
+   },
+   "dataGaps": "",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.federal.bank.in/documents/d/guest/hdfc-international-dm-em-presentation-aug-2026-class-b"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://giftcityfunds.co.in/ (secondary)"
+    },
+    {
+     "field": "Fees",
+     "ref": "HDFC International DM/EM presentation Aug-2026 (Class B)"
+    },
+    {
+     "field": "Documents",
+     "ref": "Presentation Aug-2026 hosted by distributor Federal Bank"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "hem",
+   "name": "HDFC International - Emerging Markets Equity",
+   "manager": "HDFC AMC International (IFSC)",
+   "fme": "HDFC AMC International (IFSC) Limited",
+   "category": "Retail scheme",
+   "strategy": "Passive MSCI EM via UBS UCITS ETF",
+   "geography": "Emerging markets (Taiwan/Korea/China)",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 5,000",
+   "feesText": "1.00% (Class B) + ETF TER",
+   "liquidityText": "Daily; exit 2% <1y, 1% 1-2y",
+   "performanceText": "Since launch -13.63% (Aug-26)",
+   "terAllIn": 1.1,
+   "terBasis": "1.00% Class B + ~0.10% underlying ETF",
+   "minUSD": 5000,
+   "ret6m": null,
+   "retSI": -13.63,
+   "siStart": "2026-08-27",
+   "ret1y": null,
+   "vol": 26.6,
+   "aumUSDm": null,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "2% <1y; 1% 1-2y",
+   "inception": "27-Aug-2026 (secondary: giftcityfunds.co.in)",
+   "benchmark": "MSCI Emerging Markets Total Return Net",
+   "taxNote": "Fund-level taxation; post-tax NAV mechanism as for DM fund",
+   "scores": {
+    "ret": 4,
+    "cost": 5.5,
+    "tax": 8.5,
+    "acc": 7,
+    "mgr": 7.5,
+    "fitRetail": 6,
+    "fitInstitutional": 3.5
+   },
+   "rationale": {
+    "ret": "-13.6% since launch on 27-Aug-26 with 26.6% volatility; too short a record to credit the index history.",
+    "cost": "About 1.10% all-in for a passive EM product (1.00% Class B plus underlying ETF); 2% exit load in year one.",
+    "tax": "Fund of a UCITS ETF: estate-tax-free and taxed once at fund level, as for the HDFC DM fund.",
+    "acc": "USD 5,000 minimum and daily dealing; 2% exit load in year one, 1% in year two.",
+    "mgr": "HDFC AMC group; new fund with index look-through disclosure only.",
+    "fit": "MSCI EM includes India and is dominated by Taiwan, Korea and China, so it overlaps an Indian investor's home exposure."
+   },
+   "dataGaps": "",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.federal.bank.in/documents/d/guest/hdfc-international-dm-em-presentation-aug-2026-class-b"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://giftcityfunds.co.in/ (secondary)"
+    },
+    {
+     "field": "Fees",
+     "ref": "HDFC International DM/EM presentation Aug-2026 (Class B)"
+    },
+    {
+     "field": "Documents",
+     "ref": "Presentation Aug-2026 hosted by Federal Bank"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "dsp",
+   "name": "DSP Global Equity Fund",
+   "manager": "DSP Fund Managers IFSC",
+   "fme": "DSP Fund Managers IFSC Private Ltd",
+   "category": "Retail scheme",
+   "strategy": "Active global equity, 30-50 stocks",
+   "geography": "Global (MSCI ACWI)",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 5,000",
+   "feesText": "Up to 1.00% Direct / 1.75% Regular",
+   "liquidityText": "Daily; exit 1% <24m",
+   "performanceText": "1Y -8.80% | 6M -3.12% | since launch -8.30% (Sep-25)",
+   "terAllIn": 1.0,
+   "terBasis": "Up to 1.00% Direct (incl. all costs)",
+   "minUSD": 5000,
+   "ret6m": -3.12,
+   "retSI": -8.3,
+   "siStart": "2025-09-18",
+   "ret1y": -8.8,
+   "vol": 11.77,
+   "aumUSDm": 64.4,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "1% <24m",
+   "inception": "18-Sep-2025 (secondary: giftcityfunds.co.in)",
+   "benchmark": "MSCI ACWI",
+   "taxNote": "Determinate trust taxed at fund level (FY25-26 rates incl. surcharge/cess): LTCG 14.95% (>=24m), STCG 42.74%, dividends 35.88%; post-tax NAV (subscription NAV assumes LTCG, redemption NAV STCG on unrealised gains); no further tax for resident/NRI investors, no TDS; TCS 20% on LRS > INR 10 lakh",
+   "scores": {
+    "ret": 3,
+    "cost": 6,
+    "tax": 6,
+    "acc": 7.5,
+    "mgr": 7,
+    "fitRetail": 7,
+    "fitInstitutional": 6
+   },
+   "rationale": {
+    "ret": "The only outbound fund with a full 1-year record, and it is -8.8% (USD); about 26% of the portfolio sat in cash and a liquidity fund in June 2026.",
+    "cost": "Up to 1.00% for the Direct class, mid-range for an active fund; 1% exit load for 24 months.",
+    "tax": "Holds 30-50 stocks directly, so realised short-term gains are taxed at the fund-level STCG rate of 42.74%; estate-tax-free.",
+    "acc": "USD 5,000 minimum and daily dealing; the 1% exit load runs for two years.",
+    "mgr": "DSP has a strong domestic franchise; USD 64m AUM and monthly portfolio disclosure.",
+    "fit": "Active global equity with a quality and growth tilt; a reasonable diversifier once it shows a record."
+   },
+   "dataGaps": "",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://giftcity.dspim.com/product"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://giftcity.dspim.com/product"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://giftcity.dspim.com/product"
+    },
+    {
+     "field": "Documents",
+     "ref": "Product page; June portfolio disclosure PDF https://giftcity.dspim.com/cms-content/mandatory-disclosures/june-portfolio-of-dsp-global-equity-fund.pdf; taxation & NAV note https://giftcity.dspim.com/assets/cms-content/product/dsp-global-equity-fund-taxation-&-nav-v1.0.pdf; June-2026 portfolio disclosure https://giftcity.dspim.com/cms-content/mandatory-disclosures/june-portfolio-of-dsp-global-equity-fund.pdf; Taxation & NAV note v1.0 (Sep-2025) https://giftcity.dspim.com/assets/cms-content/product/dsp-global-equity-fund-taxation-&-nav-v1.0.pdf"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://www.giftcity360.com/funds (secondary, data as of 11-Dec-2026)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026), reg. no. IFSC/Retail/2025-26/002"
+    }
+   ]
+  },
+  {
+   "id": "edcn",
+   "name": "Edelweiss Greater China Equity Fund",
+   "manager": "Edelweiss (IFSC) / JPMorgan underlying",
+   "fme": "Edelweiss Asset Management Ltd (IFSC Branch)",
+   "category": "Retail scheme",
+   "strategy": "Active Greater China equity via JPM fund",
+   "geography": "China/HK/Taiwan",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 5,000",
+   "feesText": "Direct 0.50% + opex 0.30% + underlying JPM fund",
+   "liquidityText": "Daily; exit 2% <395d, 1% <760d",
+   "performanceText": "6M -24.38% | since launch -12.98% (Mar-26) | vol 26.9%",
+   "terAllIn": 1.55,
+   "terBasis": "0.50% mgmt + 0.30% opex + underlying (est. ~0.75%)",
+   "minUSD": 5000,
+   "ret6m": -24.38,
+   "retSI": -12.98,
+   "siStart": "2026-03-10",
+   "ret1y": null,
+   "vol": 26.93,
+   "aumUSDm": 10.2,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "2% <395d; 1% <760d",
+   "inception": "10-Mar-2026 (secondary)",
+   "benchmark": "Not publicly available",
+   "taxNote": "Fund-level taxation; LRS/TCS",
+   "scores": {
+    "ret": 2,
+    "cost": 3.5,
+    "tax": 8,
+    "acc": 6.5,
+    "mgr": 7,
+    "fitRetail": 4.5,
+    "fitInstitutional": 4.5
+   },
+   "rationale": {
+    "ret": "-24.4% over six months and -13.0% since launch (10-Mar-26), with 26.9% volatility: the weakest record in the universe.",
+    "cost": "Layered fees: 0.50% management plus 0.30% opex plus the underlying JPMorgan fund, an estimated 1.5% or more all-in; exit loads for 25 months.",
+    "tax": "Fund of an offshore UCITS fund, so estate-tax-free and taxed at fund level.",
+    "acc": "USD 5,000 minimum and daily dealing, but exit loads apply for up to 760 days.",
+    "mgr": "Underlying manager JPMorgan Asset Management has a long Greater China record; feeder AUM is USD 10m.",
+    "fit": "A single-region satellite bet with high volatility; not a core holding."
+   },
+   "dataGaps": "",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://giftcity.edelweissmf.com/"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://giftcityfunds.co.in/ (secondary)"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://giftcity.edelweissmf.com/ (observed Dec-2026); Cafemutual 22-Sep-2026"
+    },
+    {
+     "field": "Documents",
+     "ref": "Edelweiss GIFT page"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://www.giftcity360.com/funds (secondary, data as of 11-Dec-2026)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "edtech",
+   "name": "Edelweiss US Technology Equity Fund",
+   "manager": "Edelweiss (IFSC) / JPMorgan underlying",
+   "fme": "Edelweiss Asset Management Ltd (IFSC Branch)",
+   "category": "Retail scheme",
+   "strategy": "Active US technology via JPM US Technology Fund",
+   "geography": "US tech",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 5,000",
+   "feesText": "Direct 0.75% + opex 0.30% + underlying",
+   "liquidityText": "Daily (T+10); exit 2% <395d",
+   "performanceText": "NFO Oct-26; no NAV yet. Underlying JPM fund since 1997",
+   "terAllIn": 1.8,
+   "terBasis": "0.75% mgmt + 0.30% opex + underlying (est.)",
+   "minUSD": 5000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": "2026-10-06",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Daily (T+10)",
+   "lockin": "None",
+   "exitLoad": "2% <395d",
+   "inception": "Oct-2026 (NFO)",
+   "benchmark": "Per underlying (Russell 1000 Equal Weight Tech - not confirmed)",
+   "taxNote": "",
+   "scores": {
+    "ret": 5,
+    "cost": 3,
+    "tax": 8,
+    "acc": 6.5,
+    "mgr": 7,
+    "fitRetail": 5,
+    "fitInstitutional": 5
+   },
+   "rationale": {
+    "ret": "No NAV yet (NFO Oct-26). The underlying JPMorgan US Technology Fund has run since 1997, which keeps the score at a neutral 5.",
+    "cost": "Estimated 1.8% all-in (0.75% management, 0.30% opex, plus the underlying fund's fees), among the highest in the retail set.",
+    "tax": "Fund of an offshore fund: estate-tax-free and taxed at fund level.",
+    "acc": "USD 5,000 minimum, daily dealing with T+10 payout, 2% exit load for 13 months.",
+    "mgr": "JPMorgan US Technology Fund manages about USD 11bn.",
+    "fit": "Sector concentration that overlaps the Nasdaq 100 and S&P 500 top holdings."
+   },
+   "dataGaps": "No NAV yet",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://giftcity.edelweissmf.com/"
+    },
+    {
+     "field": "Fees",
+     "ref": "Cafemutual 9-Oct-2026"
+    },
+    {
+     "field": "Documents",
+     "ref": "Edelweiss GIFT page"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "marc",
+   "name": "Marcellus Global Equities Fund",
+   "manager": "Marcellus (IFSC)",
+   "fme": "Marcellus Investment Managers (IFSC Branch)",
+   "category": "Retail scheme",
+   "strategy": "Concentrated global quality equity",
+   "geography": "Global",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 5,000",
+   "feesText": "Mgmt 1.75% + opex 0.25%",
+   "liquidityText": "Daily; exit 2% within 24m",
+   "performanceText": "Since launch -4.24% (Jun-26)",
+   "terAllIn": 2.0,
+   "terBasis": "1.75% mgmt + 0.25% opex",
+   "minUSD": 5000,
+   "ret6m": null,
+   "retSI": -4.24,
+   "siStart": "2026-06-25",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": 6.9,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "2% <24m",
+   "inception": "25-Jun-2026 (giftcity360); NAV 10.046 on 20-Aug-2026",
+   "benchmark": "Not publicly available",
+   "taxNote": "",
+   "scores": {
+    "ret": 4,
+    "cost": 2,
+    "tax": 7,
+    "acc": 6,
+    "mgr": 6,
+    "fitRetail": 6.5,
+    "fitInstitutional": 6
+   },
+   "rationale": {
+    "ret": "-4.2% in USD since launch on 25-Jun-26; under six months of history.",
+    "cost": "About 2.0% all-in (1.75% management plus 0.25% opex), the most expensive retail scheme, with a 2% exit load for 24 months.",
+    "tax": "Holds stocks directly, but the low-turnover quality style limits short-term gains taxed at 42.74%.",
+    "acc": "USD 5,000 minimum and daily dealing; 2% exit load for two years.",
+    "mgr": "Marcellus is well known in India for concentrated quality investing; the global fund has USD 7m AUM.",
+    "fit": "Quality-factor global equity, a different exposure from index funds."
+   },
+   "dataGaps": "",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://marcellus.in/"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://www.giftcity360.com/funds (secondary, data as of 11-Dec-2026)"
+    },
+    {
+     "field": "Fees",
+     "ref": "Cafemutual 22-Sep-2026"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://www.giftcity360.com/funds (secondary, data as of 11-Dec-2026)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "jbr",
+   "name": "JioBlackRock Advantage World Equity (IFSC)",
+   "manager": "Jio BlackRock International (IFSC)",
+   "fme": "Jio BlackRock International AMC (IFSC)",
+   "category": "Retail scheme",
+   "strategy": "Systematic active global equity (>=70% DM)",
+   "geography": "Global",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 5,000",
+   "feesText": "Direct 0.90% incl. underlying",
+   "liquidityText": "Daily; nil exit",
+   "performanceText": "Launched 4-Dec-26 (-0.52% in first week)",
+   "terAllIn": 0.9,
+   "terBasis": "0.90% Direct incl. 0.40% underlying (indicative)",
+   "minUSD": 5000,
+   "ret6m": null,
+   "retSI": -0.52,
+   "siStart": "2026-12-04",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "Nil",
+   "inception": "04-Dec-2026 (first NAV; NFO opened 26-Oct-2026)",
+   "benchmark": "None at scheme level (underlying ref MSCI World)",
+   "taxNote": "",
+   "scores": {
+    "ret": 4.5,
+    "cost": 7,
+    "tax": 8,
+    "acc": 9,
+    "mgr": 8,
+    "fitRetail": 8,
+    "fitInstitutional": 6
+   },
+   "rationale": {
+    "ret": "First NAV on 4-Dec-26, so no meaningful record; BlackRock's systematic active equity strategy has a long offshore history.",
+    "cost": "0.90% all-in for the Direct class (including about 0.40% underlying cost) and no exit load.",
+    "tax": "Fund of a BlackRock offshore fund: estate-tax-free and taxed at fund level.",
+    "acc": "USD 5,000 minimum, daily dealing and no exit load.",
+    "mgr": "BlackRock Systematic is one of the largest quantitative equity teams globally; the IFSC SID was not retrieved.",
+    "fit": "Diversified global developed-market core with a systematic active overlay; an institutional strategy at a retail ticket."
+   },
+   "dataGaps": "First NAV 4-Dec-26",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.jioblackrockamc.com/"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://www.giftcity360.com/funds (secondary, data as of 11-Dec-2026)"
+    },
+    {
+     "field": "Fees",
+     "ref": "IndMoney (updated 13-Nov-2026) - secondary"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "absem",
+   "name": "ABSL Emerging Market Equity Fund",
+   "manager": "ABSL AMC International (IFSC)",
+   "fme": "Aditya Birla Sun Life AMC International (IFSC)",
+   "category": "Retail scheme",
+   "strategy": "EM equity via ARGA EM fund",
+   "geography": "Emerging markets",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 500",
+   "feesText": "Not published",
+   "liquidityText": "Not published",
+   "performanceText": "Launched Nov-26; no public NAV",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 500,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": "2026-11-01",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Daily",
+   "lockin": "Not published",
+   "exitLoad": "Not published",
+   "inception": "Nov-2026 (launch reported)",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 4,
+    "cost": 5,
+    "tax": 8,
+    "acc": 8.5,
+    "mgr": 6.5,
+    "fitRetail": 5.5,
+    "fitInstitutional": 5.5
+   },
+   "rationale": {
+    "ret": "Launched Nov-26 with no public NAV, so there is no record to score.",
+    "cost": "TER is not published; scored at a neutral 5 and flagged.",
+    "tax": "Fund of the ARGA Emerging Market Equity Fund: estate-tax-free and taxed at fund level.",
+    "acc": "USD 500 minimum (USD 100 top-ups); exit load not published.",
+    "mgr": "ABSL with ARGA Investment Management, a value-oriented EM manager.",
+    "fit": "An emerging-market satellite that includes India exposure."
+   },
+   "dataGaps": "TER, exit load not public",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://abslgiftcity.adityabirlacapital.com/"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://cafemutual.com/news/cafe-alt/39083-absl-amc-launches-two-retail-fofs-from-gift-city"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "frus",
+   "name": "Franklin US Equity IFSC Fund",
+   "manager": "Franklin Templeton (IFSC)",
+   "fme": "Franklin Templeton Asset Management (IFSC) Pvt Ltd",
+   "category": "Retail scheme (NFO)",
+   "strategy": "Active US large cap",
+   "geography": "US",
+   "eligibility": "resident",
+   "retailEligible": true,
+   "status": "NFO",
+   "openToNewMoney": true,
+   "minTicket": "USD 5,000",
+   "feesText": "Not published",
+   "liquidityText": "Exit 2% within 24m",
+   "performanceText": "NFO 11-Nov to 11-Dec-26",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 5000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": null,
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "2% <24m",
+   "inception": "NFO 11-Nov to 11-Dec-2026",
+   "benchmark": "S&P 500",
+   "taxNote": "",
+   "scores": {
+    "ret": 4.5,
+    "cost": 4.5,
+    "tax": 7.5,
+    "acc": 6.5,
+    "mgr": 7.5,
+    "fitRetail": 6.5,
+    "fitInstitutional": 5
+   },
+   "rationale": {
+    "ret": "In NFO until 11-Dec-26, so no record yet.",
+    "cost": "TER is not published; a 2% exit load for 24 months lowers the score.",
+    "tax": "Assumed to be a feeder into a Franklin US fund (unverified), which would be estate-tax-free and taxed at fund level.",
+    "acc": "USD 5,000 minimum and daily dealing; 2% exit load for two years.",
+    "mgr": "Franklin Templeton has a long US equity research franchise.",
+    "fit": "Active US large-cap that overlaps the S&P 500 index fund."
+   },
+   "dataGaps": "Not yet on IFSCA register; TER not public",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.franklintempletonindia.com/"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://cafemutual.com/news/cafe-alt/39316-franklin-templeton-launches-outbound-fund-from-gift-city-offers-us-equity-exposure; https://www.indmoney.com/blog/mutual-funds/franklin-us-equity-ifsc-fund-review"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "bbus",
+   "name": "Baroda BNP Paribas GIFT US Small Cap Fund",
+   "manager": "Baroda BNP Paribas AM (IFSC)",
+   "fme": "Baroda BNP Paribas Asset Management India (IFSC)",
+   "category": "Cat III AIF",
+   "strategy": "Bottom-up US small cap (BNP Paribas UCITS, since 2001)",
+   "geography": "US small cap",
+   "eligibility": "resident",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 150k (U) / 250k (I) / USD 10k accredited",
+   "feesText": "Not stated",
+   "liquidityText": "Class U 2-yr lock-in; Class I nil exit",
+   "performanceText": "6M +3.48% | since launch +8.64% (Mar-26) | vol 15.3%",
+   "terAllIn": null,
+   "terBasis": "Not stated",
+   "minUSD": 150000,
+   "ret6m": 3.48,
+   "retSI": 8.64,
+   "siStart": "2026-03-10",
+   "ret1y": null,
+   "vol": 15.27,
+   "aumUSDm": null,
+   "liquidity": "Open-ended",
+   "lockin": "Class U 2 years",
+   "exitLoad": "T: 1% <1y; I: nil",
+   "inception": "10/11-Mar-2026 (feeder); underlying 19-Mar-2001",
+   "benchmark": "Russell 2000",
+   "taxNote": "AIF income exempt at fund level per presentation; capital gains tax deducted from individual redemption proceeds",
+   "scores": {
+    "ret": 7,
+    "cost": 5,
+    "tax": 7.5,
+    "acc": 4,
+    "mgr": 7,
+    "fitRetail": 8,
+    "fitInstitutional": 8.5
+   },
+   "rationale": {
+    "ret": "+3.5% over six months and +8.6% since launch (10-Mar-26) with 15.3% volatility; the underlying BNP Paribas strategy dates to 2001.",
+    "cost": "TER is not stated in the materials reviewed; scored at a neutral 5 and flagged.",
+    "tax": "Cat III AIF: capital gains tax is deducted from redemption proceeds. The underlying is a UCITS fund, so there is no US estate-tax exposure.",
+    "acc": "USD 150,000 for Class U (2-year lock-in) or USD 250,000 for Class I (no exit load); USD 10,000 for accredited investors.",
+    "mgr": "BNP Paribas Asset Management runs the underlying fund (93 holdings).",
+    "fit": "US small caps diversify away from the mega-cap concentration that most Indian global portfolios already hold, and are harder to replicate cheaply."
+   },
+   "dataGaps": "TER not stated",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.barodabnpparibasmf.in/"
+    },
+    {
+     "field": "NAV",
+     "ref": "giftcityfunds.co.in"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://www.federal.bank.in/documents/d/guest/baroda-bnp-paribas-gift-us-small-cap-fund-_ppt_july-2026"
+    },
+    {
+     "field": "Documents",
+     "ref": "Distributor presentation Jul-2026"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "absbc",
+   "name": "ABSL Global Bluechip Equity Fund (IFSC)",
+   "manager": "ABSL AMC International (IFSC)",
+   "fme": "Aditya Birla Sun Life AMC International (IFSC)",
+   "category": "Cat III AIF",
+   "strategy": "Concentrated 20-30 global bluechips",
+   "geography": "Global",
+   "eligibility": "resident",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 150k / 75k accredited",
+   "feesText": "Not published",
+   "liquidityText": "Not published",
+   "performanceText": "No public NAV",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 150000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": "2025-04-01",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Open-ended",
+   "lockin": "Not published",
+   "exitLoad": "Not published",
+   "inception": "Apr-2025",
+   "benchmark": "MSCI ACWI",
+   "taxNote": "",
+   "scores": {
+    "ret": 4,
+    "cost": 5,
+    "tax": 6.5,
+    "acc": 4,
+    "mgr": 6,
+    "fitRetail": 6.5,
+    "fitInstitutional": 5.5
+   },
+   "rationale": {
+    "ret": "No public NAV or returns.",
+    "cost": "TER is not published; scored at a neutral 5.",
+    "tax": "Holds 20-30 stocks directly, so short-term gains are taxed at the fund-level STCG rate.",
+    "acc": "USD 150,000 minimum (USD 75,000 for accredited investors).",
+    "mgr": "ABSL; target corpus USD 200m, current AUM undisclosed.",
+    "fit": "Concentrated global bluechips that overlap a global core holding."
+   },
+   "dataGaps": "NAV, TER not public",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://abslgiftcity.adityabirlacapital.com/"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://tequity.pages.dev/gift-city/aif/ (secondary)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "mirga",
+   "name": "Mirae Asset Global Allocation Fund",
+   "manager": "Mirae Asset (IFSC)",
+   "fme": "Mirae Asset Investment Managers (India) Pvt Ltd - IFSC Branch",
+   "category": "Cat III AIF (close-ended)",
+   "strategy": "Global ETFs + themes (AI, semis)",
+   "geography": "Global",
+   "eligibility": "resident",
+   "retailEligible": false,
+   "status": "Closed-ended",
+   "openToNewMoney": false,
+   "minTicket": "USD 150,000",
+   "feesText": "Not published",
+   "liquidityText": "Close-ended: no redemption before term",
+   "performanceText": "NAV 10.81 (Aug-26, stale) vs 10.00 launch Apr-25",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 150000,
+   "ret6m": null,
+   "retSI": 8.13,
+   "siStart": "2025-04-01",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Close-ended",
+   "lockin": "To term",
+   "exitLoad": "n/a",
+   "inception": "Apr-2025 (launch, Business Standard)",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 5,
+    "cost": 5,
+    "tax": 7.5,
+    "acc": 2,
+    "mgr": 6.5,
+    "fitRetail": 6,
+    "fitInstitutional": 4
+   },
+   "rationale": {
+    "ret": "About +8.1% from launch (Apr-25) to the last available NAV in Aug-26; the NAV is stale.",
+    "cost": "TER is not published; scored at a neutral 5.",
+    "tax": "Invests through ETFs, so estate-tax-free and taxed at fund level.",
+    "acc": "Close-ended: no redemption before term, plus a USD 150,000 minimum.",
+    "mgr": "Mirae Asset has a large global ETF platform.",
+    "fit": "Global ETFs with thematic tilts (AI, semiconductors)."
+   },
+   "dataGaps": "NAV stale; TER not public",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://giftcity.miraeassetmf.co.in/"
+    },
+    {
+     "field": "NAV",
+     "ref": "giftcityfunds.co.in (secondary)"
+    },
+    {
+     "field": "Documents",
+     "ref": "Product presentation Apr-2026"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "aira",
+   "name": "Airavat Global Technology Fund R",
+   "manager": "Airavat Capital (IFSC)",
+   "fme": "Airavat Capital (IFSC)",
+   "category": "Cat III AIF (hedge)",
+   "strategy": "Global listed tech long/short",
+   "geography": "Global tech",
+   "eligibility": "resident",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "Not published (restricted scheme, likely USD 150k)",
+   "feesText": "Not published (hedge-fund style assumed)",
+   "liquidityText": "Not published",
+   "performanceText": "No public data",
+   "terAllIn": null,
+   "terBasis": "Not published (hedge-fund style assumed)",
+   "minUSD": 150000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": null,
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Not published",
+   "lockin": "Not published",
+   "exitLoad": "Not published",
+   "inception": "Announced 20-Jun-2023",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 3.5,
+    "cost": 2,
+    "tax": 4,
+    "acc": 3,
+    "mgr": 4.5,
+    "fitRetail": 5,
+    "fitInstitutional": 5
+   },
+   "rationale": {
+    "ret": "No public performance data.",
+    "cost": "Fees are not published; hedge-fund economics (2% and 20%) are assumed and flagged.",
+    "tax": "A long/short trading strategy realises short-term gains taxed at 42.74% at fund level.",
+    "acc": "Restricted scheme with terms not published.",
+    "mgr": "Boutique manager with limited public disclosure.",
+    "fit": "Global technology long/short; diversifying only if the short book is meaningful."
+   },
+   "dataGaps": "Fees and performance not public",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://inc42.com/?p=402862"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "wfgo",
+   "name": "Waterfield Global Opportunity Fund",
+   "manager": "Waterfield Advisors (IFSC)",
+   "fme": "Waterfield Advisors (IFSC)",
+   "category": "Cat III AIF",
+   "strategy": "Outbound global equity, commodities, themes",
+   "geography": "Global",
+   "eligibility": "resident",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "Not published (restricted scheme)",
+   "feesText": "Not published",
+   "liquidityText": "Not published",
+   "performanceText": "Launched Sep-26; no data",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 150000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": "2026-09-01",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Not published",
+   "lockin": "Not published",
+   "exitLoad": "Not published",
+   "inception": "Launched Sep-2026",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 3.5,
+    "cost": 5,
+    "tax": 6.5,
+    "acc": 3.5,
+    "mgr": 5.5,
+    "fitRetail": 6.5,
+    "fitInstitutional": 6
+   },
+   "rationale": {
+    "ret": "Launched Sep-26 with no public data.",
+    "cost": "Fees are not published; scored at a neutral 5.",
+    "tax": "Mixed equity and commodity exposure with tax that depends on holding structure.",
+    "acc": "Restricted scheme; terms not published.",
+    "mgr": "Waterfield Advisors is an established multi-family-office adviser.",
+    "fit": "Multi-asset global exposure."
+   },
+   "dataGaps": "Terms not public",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://india.entrepreneur.com/business-news/waterfield-advisors-launches-two-gift-city-funds"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "wffi",
+   "name": "Waterfield Global Fixed Income Fund",
+   "manager": "Waterfield Advisors (IFSC)",
+   "fme": "Waterfield Advisors (IFSC)",
+   "category": "Cat III AIF",
+   "strategy": "Outbound global debt",
+   "geography": "Global fixed income",
+   "eligibility": "resident",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "Not published (restricted scheme)",
+   "feesText": "Not published",
+   "liquidityText": "Not published",
+   "performanceText": "Launched Sep-26; no data",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 150000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": "2026-09-01",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Not published",
+   "lockin": "Not published",
+   "exitLoad": "Not published",
+   "inception": "Launched Sep-2026",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 3.5,
+    "cost": 5,
+    "tax": 5,
+    "acc": 3.5,
+    "mgr": 5.5,
+    "fitRetail": 8,
+    "fitInstitutional": 7.5
+   },
+   "rationale": {
+    "ret": "Launched Sep-26 with no public data.",
+    "cost": "Fees are not published; scored at a neutral 5.",
+    "tax": "Interest income is taxed at fund level near the top slab, which makes bonds the least tax-efficient asset in this wrapper.",
+    "acc": "Restricted scheme; terms not published.",
+    "mgr": "Waterfield Advisors is an established multi-family-office adviser.",
+    "fit": "USD investment-grade bonds are rare in Indian portfolios and reduce equity concentration."
+   },
+   "dataGaps": "Terms not public",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://india.entrepreneur.com/business-news/waterfield-advisors-launches-two-gift-city-funds"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "hflx",
+   "name": "HDFC India Flexi Cap Fund (IFSC)",
+   "manager": "HDFC AMC International (IFSC)",
+   "fme": "HDFC AMC International (IFSC) Limited",
+   "category": "Cat III AIF (feeder)",
+   "strategy": "Indian flexi-cap equity (master since 1995, USD 11.3bn)",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 150k (A) / 50k (AR)",
+   "feesText": "1.35% + master TER (~2% all-in)",
+   "liquidityText": "Daily; exit = master within 1y",
+   "performanceText": "1Y +4.38% | 6M +19.93% | since launch +2.17% p.a. (Nov-24)",
+   "terAllIn": 2.05,
+   "terBasis": "1.35% Class A + master TER (~0.7%)",
+   "minUSD": 50000,
+   "ret6m": 19.93,
+   "retSI": 2.17,
+   "siStart": "2024-11-04",
+   "ret1y": 4.38,
+   "vol": 15.33,
+   "aumUSDm": null,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "As master, within 1y",
+   "inception": "Feeder 04-Nov-2024 (secondary); master 01-Jan-1995",
+   "benchmark": "NIFTY 500 TR",
+   "taxNote": "Fund-level taxation in India (per AMC); see Tax sheet",
+   "scores": {
+    "ret": 9,
+    "cost": 3,
+    "tax": 8,
+    "acc": 5.5,
+    "mgr": 9,
+    "fitRetail": 5,
+    "fitInstitutional": 6
+   },
+   "rationale": {
+    "ret": "Best 6-month (+19.9%) and 1-year (+4.4%) USD returns in the database, feeding a master fund running since 1995 with USD 11.3bn.",
+    "cost": "About 2.05% all-in (1.35% feeder plus the master's TER), expensive for the asset class.",
+    "tax": "Specified fund for non-residents: investor income is exempt in India and the fund pays concessional rates.",
+    "acc": "USD 50,000 (Class AR) to USD 150,000 (Class A), with daily dealing.",
+    "mgr": "HDFC Flexi Cap is one of India's flagship actively managed funds.",
+    "fit": "Indian equity is home bias for an Indian family, so it adds little diversification at family level."
+   },
+   "dataGaps": "",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.federal.bank.in/documents/d/guest/hdfc-ifsc-presentation-sep-2026"
+    },
+    {
+     "field": "NAV",
+     "ref": "giftcityfunds.co.in (secondary)"
+    },
+    {
+     "field": "Fees",
+     "ref": "HDFC IFSC presentation Sep-2026 (data 30-Sep-2026)"
+    },
+    {
+     "field": "Documents",
+     "ref": "HDFC IFSC presentation Sep-2026 (Federal Bank hosted); HDFC AMC International annual report FY25 https://files.hdfcfund.com/s3fs-public/2025-06/HDFC_AMC_INTERNATIONAL%20AR%202024-25_03-06-2025_V4.pdf"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "ppif",
+   "name": "Parag Parikh India Flexi Cap Fund (GIFT)",
+   "manager": "PPFAS (IFSC)",
+   "fme": "PPFAS Alternate Asset Managers IFSC Private Ltd",
+   "category": "Retail scheme (NRI)",
+   "strategy": "Feeder into Parag Parikh Flexi Cap",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 10,000",
+   "feesText": "Feeder 0.30% + master",
+   "liquidityText": "Daily; no lock-in",
+   "performanceText": "Launched Nov-26 (10 NAVs); master has long record",
+   "terAllIn": 0.93,
+   "terBasis": "0.30% feeder + master Direct TER (~0.63%)",
+   "minUSD": 10000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": "2026-11-01",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "Nil",
+   "inception": "First NAV 04-Dec-2026 (NAV history page); launch reported 23-Nov-2026",
+   "benchmark": "Nifty 500 TRI (master)",
+   "taxNote": "Fund-level taxation; non-resident investors",
+   "scores": {
+    "ret": 7,
+    "cost": 6.5,
+    "tax": 8,
+    "acc": 8,
+    "mgr": 9,
+    "fitRetail": 5,
+    "fitInstitutional": 6
+   },
+   "rationale": {
+    "ret": "The feeder launched Nov-26; the master Parag Parikh Flexi Cap is one of India's strongest long-run flexi-cap records.",
+    "cost": "About 0.93% all-in (0.30% feeder plus the master's Direct TER), half the cost of the HDFC feeder.",
+    "tax": "Specified fund for non-residents with the same exemptions as other India feeders.",
+    "acc": "USD 10,000 minimum, daily dealing, no lock-in.",
+    "mgr": "PPFAS has a long, transparent record in the master fund.",
+    "fit": "Indian equity with some overseas holdings in the master; still home bias at family level."
+   },
+   "dataGaps": "Feeder record < 1 month",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://gift.ppfas.com/product/invest-in-india/parag-parikh-india-flexicap-fund/"
+    },
+    {
+     "field": "NAV",
+     "ref": "https://gift.ppfas.com/product/invest-in-india/parag-parikh-india-flexicap-fund/nav-history/"
+    },
+    {
+     "field": "Fees",
+     "ref": "gift.ppfas.com/product/invest-in-india/parag-parikh-india-flexicap-fund/PPIFCF_Offer_Document.pdf"
+    },
+    {
+     "field": "Documents",
+     "ref": "Offer Document (PPIFCF_Offer_Document.pdf); flyer; NAV history"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "sund",
+   "name": "Sundaram India Mid Cap - GIFT",
+   "manager": "Sundaram (IFSC)",
+   "fme": "Sundaram Asset Management (IFSC Branch)",
+   "category": "Retail scheme (NRI)",
+   "strategy": "Indian mid cap",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 1,000",
+   "feesText": "Not published",
+   "liquidityText": "Daily",
+   "performanceText": "6M +6.83% | since launch +14.10% (Mar-26)",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 1000,
+   "ret6m": 6.83,
+   "retSI": 14.1,
+   "siStart": "2026-03-19",
+   "ret1y": null,
+   "vol": 15.79,
+   "aumUSDm": 24.6,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "Not published",
+   "inception": "19-Mar-2026 (secondary)",
+   "benchmark": "Nifty Midcap 150 TRI (master)",
+   "taxNote": "",
+   "scores": {
+    "ret": 7.5,
+    "cost": 5,
+    "tax": 8,
+    "acc": 8.5,
+    "mgr": 6.5,
+    "fitRetail": 4.5,
+    "fitInstitutional": 5.5
+   },
+   "rationale": {
+    "ret": "+6.8% over six months and +14.1% since launch (19-Mar-26): the best since-launch return among India feeders.",
+    "cost": "TER is not published; scored at a neutral 5.",
+    "tax": "Specified fund for non-residents.",
+    "acc": "USD 1,000 minimum with daily dealing.",
+    "mgr": "Sundaram is a mid-sized AMC; feeder AUM is USD 24.6m.",
+    "fit": "Indian mid caps add home-market concentration."
+   },
+   "dataGaps": "TER not public",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.sundarammutual.com/"
+    },
+    {
+     "field": "NAV",
+     "ref": "giftcityfunds.co.in (secondary)"
+    },
+    {
+     "field": "Fees",
+     "ref": "Cafemutual 22-Sep-2026"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://www.giftcity360.com/funds (secondary, data as of 11-Dec-2026)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "mirin",
+   "name": "Mirae Asset India Equity Allocation Fund",
+   "manager": "Mirae Asset (IFSC)",
+   "fme": "Mirae Asset Investment Managers (India) Pvt Ltd - IFSC Branch",
+   "category": "Cat III AIF",
+   "strategy": "Indian equity via onshore MFs",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 150,000",
+   "feesText": "Not published",
+   "liquidityText": "Not published",
+   "performanceText": "6M +12.84% | since launch +10.26% (Apr-26)",
+   "terAllIn": null,
+   "terBasis": "Not published",
+   "minUSD": 150000,
+   "ret6m": 12.84,
+   "retSI": 10.26,
+   "siStart": "2026-04-28",
+   "ret1y": null,
+   "vol": 14.58,
+   "aumUSDm": null,
+   "liquidity": "Not published",
+   "lockin": "Not published",
+   "exitLoad": "Not published",
+   "inception": "28-Apr-2026 (Class A1, secondary)",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 7.5,
+    "cost": 5,
+    "tax": 7.5,
+    "acc": 4,
+    "mgr": 6.5,
+    "fitRetail": 4.5,
+    "fitInstitutional": 5
+   },
+   "rationale": {
+    "ret": "+12.8% over six months and +10.3% since launch (28-Apr-26).",
+    "cost": "TER is not published; scored at a neutral 5.",
+    "tax": "Specified fund for non-residents; holds onshore mutual funds.",
+    "acc": "USD 150,000 restricted-scheme minimum.",
+    "mgr": "Mirae Asset has a sizeable Indian equity franchise.",
+    "fit": "Indian equity allocation adds home bias."
+   },
+   "dataGaps": "TER not public",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://giftcity.miraeassetmf.co.in/"
+    },
+    {
+     "field": "NAV",
+     "ref": "giftcityfunds.co.in (secondary); AMC NAV page https://giftcity.miraeassetmf.co.in/nav-and-performance"
+    },
+    {
+     "field": "Documents",
+     "ref": "Product presentation Mar-2026 miraeassetmf.co.in"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "hn50",
+   "name": "HDFC India Nifty 50 Fund (IFSC)",
+   "manager": "HDFC AMC International (IFSC)",
+   "fme": "HDFC AMC International (IFSC) Limited",
+   "category": "Cat III AIF",
+   "strategy": "Passive Nifty 50",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 150k (A) / 50k (AR)",
+   "feesText": "0.60% + master 0.05%",
+   "liquidityText": "Daily; nil exit",
+   "performanceText": "1Y -2.45% | 6M +15.95%",
+   "terAllIn": 0.65,
+   "terBasis": "0.60% Class A + 0.05% master ETF",
+   "minUSD": 50000,
+   "ret6m": 15.95,
+   "retSI": -2.94,
+   "siStart": "2025-07-16",
+   "ret1y": -2.45,
+   "vol": 16.16,
+   "aumUSDm": null,
+   "liquidity": "Daily",
+   "lockin": "None",
+   "exitLoad": "Nil",
+   "inception": "Feeder 16-Jul-2025 (secondary); master ETF 09-Dec-2015",
+   "benchmark": "NIFTY 50 TRI",
+   "taxNote": "Fund-level taxation in India (per AMC); see Tax sheet",
+   "scores": {
+    "ret": 6,
+    "cost": 7.5,
+    "tax": 8,
+    "acc": 6,
+    "mgr": 7.5,
+    "fitRetail": 4,
+    "fitInstitutional": 3.5
+   },
+   "rationale": {
+    "ret": "Index return: -2.5% over one year, +16.0% over six months.",
+    "cost": "About 0.65% all-in (0.60% feeder plus 0.05% master ETF), cheap for India access.",
+    "tax": "Specified fund for non-residents.",
+    "acc": "USD 50,000 (Class AR) minimum, daily dealing, nil exit load.",
+    "mgr": "HDFC; passive mandate with low key-person risk.",
+    "fit": "Indian large-cap beta, the most home-biased option."
+   },
+   "dataGaps": "",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.federal.bank.in/documents/d/guest/hdfc-ifsc-presentation-sep-2026"
+    },
+    {
+     "field": "NAV",
+     "ref": "giftcityfunds.co.in (secondary)"
+    },
+    {
+     "field": "Fees",
+     "ref": "HDFC IFSC presentation Sep-2026 (data 30-Sep-2026)"
+    },
+    {
+     "field": "Documents",
+     "ref": "HDFC IFSC presentation Sep-2026 (Federal Bank hosted); HDFC AMC International annual report FY25 https://files.hdfcfund.com/s3fs-public/2025-06/HDFC_AMC_INTERNATIONAL%20AR%202024-25_03-06-2025_V4.pdf"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "icsn",
+   "name": "ICICI Prudential Smart Navigator Fund (IFSC)",
+   "manager": "ICICI Prudential (IFSC)",
+   "fme": "ICICI Prudential AMC Ltd (IFSC Branch)",
+   "category": "Cat III AIF",
+   "strategy": "Allocation across Indian sector/thematic MFs",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 40k (P2) / 150k (C1) / 1m (C2)",
+   "feesText": "Mgmt 1.60% + placement up to 2% + underlying",
+   "liquidityText": "Nil exit",
+   "performanceText": "Since launch -4.67% in INR (Feb-26)",
+   "terAllIn": null,
+   "terBasis": "1.60% mgmt + placement up to 2% + underlying",
+   "minUSD": 40000,
+   "ret6m": null,
+   "retSI": -4.67,
+   "siStart": "2026-02-03",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Open-ended",
+   "lockin": "None",
+   "exitLoad": "Nil",
+   "inception": "03-Feb-2026",
+   "benchmark": "Nifty 500 TRI",
+   "taxNote": "Specified fund: concessional tax on dividend/interest, capital gains exemption (other than Indian company shares) under s.11 & Sch VI Income-tax Act 2025; investors may be exempt from filing ITR; UK HMRC reporting fund status for A1/C1",
+   "scores": {
+    "ret": 3.5,
+    "cost": 2,
+    "tax": 7.5,
+    "acc": 5,
+    "mgr": 6.5,
+    "fitRetail": 4,
+    "fitInstitutional": 4
+   },
+   "rationale": {
+    "ret": "-4.7% (INR) since launch on 3-Feb-26.",
+    "cost": "1.60% management fee plus a placement fee of up to 2% plus underlying fund costs: the highest fee stack among India feeders.",
+    "tax": "Specified fund for non-residents.",
+    "acc": "USD 40,000 (Class P2) to USD 1m (Class C2); nil exit load.",
+    "mgr": "ICICI Prudential has a large domestic franchise; this is a tactical fund-of-funds.",
+    "fit": "Tactical Indian sector rotation; home bias."
+   },
+   "dataGaps": "",
+   "sources": [
+    {
+     "field": "Website",
+     "ref": "https://www.icicipruamc.com/"
+    },
+    {
+     "field": "Fees",
+     "ref": "https://www.federal.bank.in/documents/d/guest/icici-prudential-smart-navigator-fund-ifsc-sept-2026"
+    },
+    {
+     "field": "Documents",
+     "ref": "Factsheet Sep-2026 (via Federal Bank)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "irage",
+   "name": "iRage Stratus Fund",
+   "manager": "iRage (IFSC)",
+   "fme": "iRage Investment Management LLP",
+   "category": "Cat III AIF",
+   "strategy": "Systematic market-neutral long/short (derivatives, FI)",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 150k / 25k accredited",
+   "feesText": "Performance fee above 8% hurdle + HWM",
+   "liquidityText": "Not published",
+   "performanceText": "No public data",
+   "terAllIn": null,
+   "terBasis": "Mgmt fee not published; performance fee above 8% hurdle with HWM",
+   "minUSD": 150000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": null,
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Not published",
+   "lockin": "Not published",
+   "exitLoad": "Not published",
+   "inception": "",
+   "benchmark": "Bloomberg Quantitative Equity Market Neutral Hedge Fund Index",
+   "taxNote": "Stated: capital gains exempt at fund and investor level (non-resident specified fund)",
+   "scores": {
+    "ret": 4,
+    "cost": 3,
+    "tax": 5,
+    "acc": 4,
+    "mgr": 5.5,
+    "fitRetail": 7,
+    "fitInstitutional": 7
+   },
+   "rationale": {
+    "ret": "No public performance record.",
+    "cost": "Management fee not published; performance fee above an 8% hurdle with a high-water mark.",
+    "tax": "Derivative trading income is less tax-efficient than capital gains.",
+    "acc": "USD 150,000 minimum (USD 25,000 for accredited investors).",
+    "mgr": "iRage is an established Indian quantitative trading firm.",
+    "fit": "Market-neutral returns have low correlation to the equity holdings that dominate the rest of the portfolio."
+   },
+   "dataGaps": "Returns, mgmt fee not public",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://belong.zohodesk.in/portal/en/kb/aifs/schemes-available/irage-stratus-fund (distributor KB)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "wsa",
+   "name": "Whitespacealpha International Trust",
+   "manager": "Whitespace International AMC (IFSC)",
+   "fme": "Whitespace International AMC Ltd (IFSC)",
+   "category": "Cat III AIF",
+   "strategy": "Market-neutral volatility over AAA/sovereign debt",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Open",
+   "openToNewMoney": true,
+   "minTicket": "USD 150k / 50k accredited",
+   "feesText": "Mgmt 2%",
+   "liquidityText": "Exit 2% y1, 1% y2",
+   "performanceText": "No public data",
+   "terAllIn": 2.0,
+   "terBasis": "2% management fee (Class A)",
+   "minUSD": 150000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": "2025-11-01",
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Open-ended",
+   "lockin": "None",
+   "exitLoad": "2% y1; 1% y2",
+   "inception": "01-Nov-2025",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 4,
+    "cost": 2.5,
+    "tax": 5,
+    "acc": 3.5,
+    "mgr": 4.5,
+    "fitRetail": 6.5,
+    "fitInstitutional": 6.5
+   },
+   "rationale": {
+    "ret": "No public performance record (launched Nov-25).",
+    "cost": "2% management fee for Class A.",
+    "tax": "Volatility trading over debt produces income taxed less favourably than long-term gains.",
+    "acc": "USD 150,000 minimum; exit loads of 2% in year one and 1% in year two.",
+    "mgr": "Small boutique manager.",
+    "fit": "Absolute-return profile with a capital-preservation focus."
+   },
+   "dataGaps": "Returns not public",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://helpdesk.getbelong.com/portal/en/kb/aifs/schemes-available/whitespace-alpha-international-fund; https://www.altportfunds.com/investments/whitespacealpha-international-trust/ (secondary)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026), reg. no. IFSC/AIF3/2024-25/0176"
+    }
+   ]
+  },
+  {
+   "id": "kdr",
+   "name": "Kedaara Capital Growth Fund IV (GIFT)",
+   "manager": "Kedaara Capital",
+   "fme": "Kedaara Capital",
+   "category": "Cat II AIF (PE)",
+   "strategy": "Control / significant-minority growth PE",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Closed vintage (final close 2024)",
+   "openToNewMoney": false,
+   "minTicket": "Institutional commitment (typically USD 1m+)",
+   "feesText": "Not public (PE norm ~2% + 20% carry)",
+   "liquidityText": "8-10+ yr fund term",
+   "performanceText": "Private: no public returns",
+   "terAllIn": null,
+   "terBasis": "Not public (PE norm ~2% + 20% carry)",
+   "minUSD": 1000000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": null,
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": 1740,
+   "liquidity": "Fund term",
+   "lockin": "Fund term",
+   "exitLoad": "n/a",
+   "inception": "Final close 2024",
+   "benchmark": "N/A (private fund)",
+   "taxNote": "Cat I/II AIF: pass-through for income other than business income (IT Act 2025 s.224); investors taxed directly; non-residents eligible for IFSC exemptions",
+   "scores": {
+    "ret": 6,
+    "cost": 2,
+    "tax": 7,
+    "acc": 1,
+    "mgr": 9,
+    "fitRetail": 7.5,
+    "fitInstitutional": 8.5
+   },
+   "rationale": {
+    "ret": "No public returns; scored on franchise strength (Fund IV closed at USD 1.74bn, India's largest PE raise).",
+    "cost": "PE fee norm of about 2% plus 20% carry assumed.",
+    "tax": "Cat II AIF with pass-through: investors are taxed as if they held the investments directly.",
+    "acc": "Closed vintage: access is only through the next fund, with an institutional commitment and an 8-10 year lock-up.",
+    "mgr": "Top-tier Indian growth and control private-equity manager.",
+    "fit": "Private-market exposure with an illiquidity premium that listed funds cannot provide."
+   },
+   "dataGaps": "Private fund; fundraise closed",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://inc42.com/buzz/kedaara-capital-wraps-up-indias-largest-pe-fund"
+    },
+    {
+     "field": "Documents",
+     "ref": "Inc42; ION Analytics; DealStreetAsia"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://inc42.com/buzz/kedaara-capital-wraps-up-indias-largest-pe-fund"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "mult",
+   "name": "Multiples Private Equity GIFT Fund IV",
+   "manager": "Multiples Alternate AM",
+   "fme": "Multiples Alternate Asset Management (IFSC)",
+   "category": "Cat II AIF (PE)",
+   "strategy": "Mid-market growth / buyout PE",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Status unverified (likely closed)",
+   "openToNewMoney": false,
+   "minTicket": "Institutional commitment",
+   "feesText": "Not public (PE norm assumed)",
+   "liquidityText": "Fund term",
+   "performanceText": "Private: no public returns",
+   "terAllIn": null,
+   "terBasis": "Not public (PE norm assumed)",
+   "minUSD": 1000000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": null,
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Fund term",
+   "lockin": "Fund term",
+   "exitLoad": "n/a",
+   "inception": "",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 6,
+    "cost": 2,
+    "tax": 7,
+    "acc": 1,
+    "mgr": 8.5,
+    "fitRetail": 7.5,
+    "fitInstitutional": 8.5
+   },
+   "rationale": {
+    "ret": "No public returns; scored on franchise.",
+    "cost": "PE fee norm assumed.",
+    "tax": "Cat II pass-through.",
+    "acc": "Institutional commitment and a multi-year lock-up; fundraising status unverified.",
+    "mgr": "Established Indian mid-market growth and buyout manager.",
+    "fit": "Private-market exposure."
+   },
+   "dataGaps": "Private fund",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://www.altportfunds.com/investments/multiples-private-equity-gift-fund-iv-fund/ (secondary)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026), reg. no. IFSC/AIF2/2022-23/0037 (31-Jan-2023)"
+    }
+   ]
+  },
+  {
+   "id": "tn",
+   "name": "True North (GIFT) Fund VII",
+   "manager": "True North Managers",
+   "fme": "True North Managers (IFSC)",
+   "category": "Cat II AIF (PE)",
+   "strategy": "Growth & buyout in consumer businesses",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Status unverified",
+   "openToNewMoney": false,
+   "minTicket": "Institutional commitment",
+   "feesText": "Not public (PE norm assumed)",
+   "liquidityText": "Fund term",
+   "performanceText": "Private: no public returns",
+   "terAllIn": null,
+   "terBasis": "Not public (PE norm assumed)",
+   "minUSD": 1000000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": null,
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": null,
+   "liquidity": "Fund term",
+   "lockin": "Fund term",
+   "exitLoad": "n/a",
+   "inception": "",
+   "benchmark": "",
+   "taxNote": "",
+   "scores": {
+    "ret": 6,
+    "cost": 2,
+    "tax": 7,
+    "acc": 1,
+    "mgr": 8.5,
+    "fitRetail": 7.5,
+    "fitInstitutional": 8.5
+   },
+   "rationale": {
+    "ret": "No public returns; scored on franchise.",
+    "cost": "PE fee norm assumed.",
+    "tax": "Cat II pass-through.",
+    "acc": "Institutional commitment and a multi-year lock-up; fundraising status unverified.",
+    "mgr": "True North has invested in Indian private equity since 1999.",
+    "fit": "Private-market exposure focused on consumer businesses."
+   },
+   "dataGaps": "Private fund",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://www.altportfunds.com/investments/true-north-gift-fund-vii/ (secondary)"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026), reg. no. IFSC/AIF2/2021-22/0019 (08-Feb-2022)"
+    }
+   ]
+  },
+  {
+   "id": "niif",
+   "name": "NIIF Private Markets GIFT Fund II",
+   "manager": "NIIF",
+   "fme": "National Investment and Infrastructure Fund (NIIF)",
+   "category": "Cat II AIF (FoF)",
+   "strategy": "Fund of Indian PE/VC funds",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Status unverified",
+   "openToNewMoney": false,
+   "minTicket": "Institutional commitment",
+   "feesText": "Two fee layers (FoF)",
+   "liquidityText": "Fund term",
+   "performanceText": "Private: no public returns",
+   "terAllIn": null,
+   "terBasis": "Not public (two fee layers)",
+   "minUSD": 1000000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": null,
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": 750,
+   "liquidity": "Fund term",
+   "lockin": "Fund term",
+   "exitLoad": "n/a",
+   "inception": "Commitments 2025",
+   "benchmark": "N/A (private fund)",
+   "taxNote": "Cat I/II AIF: pass-through for income other than business income (IT Act 2025 s.224); investors taxed directly; non-residents eligible for IFSC exemptions",
+   "scores": {
+    "ret": 5.5,
+    "cost": 1.5,
+    "tax": 7,
+    "acc": 1,
+    "mgr": 8.5,
+    "fitRetail": 7.5,
+    "fitInstitutional": 8.5
+   },
+   "rationale": {
+    "ret": "No public returns; scored on the programme's institutional backing.",
+    "cost": "Fund of funds: two layers of fees.",
+    "tax": "Cat II pass-through.",
+    "acc": "Institutional commitment and a multi-year lock-up; fundraising status unverified.",
+    "mgr": "Government-anchored platform with AIIB and NDB as LPs.",
+    "fit": "Diversified exposure across Indian PE and VC managers."
+   },
+   "dataGaps": "Private fund",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://www.aiib.org/en/projects/details/2024/approved/India-NIIF-PMF-II.html"
+    },
+    {
+     "field": "Documents",
+     "ref": "AIIB project P000832; NDB disclosure; DealStreetAsia"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://www.aiib.org/en/projects/details/2024/approved/India-NIIF-PMF-II.html"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  },
+  {
+   "id": "blume",
+   "name": "Blume Ventures GIFT Fund V",
+   "manager": "Blume Ventures",
+   "fme": "Blume Ventures",
+   "category": "Cat II AIF (VC)",
+   "strategy": "Seed / early-stage tech VC",
+   "geography": "India",
+   "eligibility": "offshore",
+   "retailEligible": false,
+   "status": "Status unverified",
+   "openToNewMoney": false,
+   "minTicket": "Institutional commitment",
+   "feesText": "Not public (VC norm assumed)",
+   "liquidityText": "Fund term",
+   "performanceText": "Private: no public returns",
+   "terAllIn": null,
+   "terBasis": "Not public (VC norm assumed)",
+   "minUSD": 1000000,
+   "ret6m": null,
+   "retSI": null,
+   "siStart": null,
+   "ret1y": null,
+   "vol": null,
+   "aumUSDm": 175,
+   "liquidity": "Fund term",
+   "lockin": "Fund term",
+   "exitLoad": "n/a",
+   "inception": "Fund V launched 2025",
+   "benchmark": "N/A (private fund)",
+   "taxNote": "Cat I/II AIF: pass-through for income other than business income (IT Act 2025 s.224); investors taxed directly; non-residents eligible for IFSC exemptions",
+   "scores": {
+    "ret": 5.5,
+    "cost": 2,
+    "tax": 7,
+    "acc": 1,
+    "mgr": 8,
+    "fitRetail": 6.5,
+    "fitInstitutional": 7.5
+   },
+   "rationale": {
+    "ret": "No public returns; scored on franchise.",
+    "cost": "VC fee norm assumed.",
+    "tax": "Cat II pass-through.",
+    "acc": "Institutional commitment and a 10-year lock-up; fundraising status unverified.",
+    "mgr": "One of India's leading seed-stage venture managers.",
+    "fit": "Venture exposure with high dispersion of outcomes."
+   },
+   "dataGaps": "Private fund",
+   "sources": [
+    {
+     "field": "Fees",
+     "ref": "https://www.whalesbook.com/news/English/startupsvc/Blume-Ventures-Roars-Back-dollar175M-Fund-V-Launched-to-Supercharge-Indias-Tech-Stars/6911b33ed4f9ff86a5dcf5ae"
+    },
+    {
+     "field": "Documents",
+     "ref": "Whalesbook; IFC project IFC-51231; altportfunds listing"
+    },
+    {
+     "field": "AUM",
+     "ref": "https://www.whalesbook.com/news/English/startupsvc/Blume-Ventures-Roars-Back-dollar175M-Fund-V-Launched-to-Supercharge-Indias-Tech-Stars/6911b33ed4f9ff86a5dcf5ae"
+    },
+    {
+     "field": "Register",
+     "ref": "IFSCA directory, ifsca.gov.in/DirectoryList (11-Dec-2026)"
+    }
+   ]
+  }
+ ]
+}

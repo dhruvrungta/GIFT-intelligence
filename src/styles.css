@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens. Dark is the default terminal palette; light is optional. */
+:root,
+.dark {
+  --bg: 11 15 20;        /* #0B0F14 */
+  --bg2: 17 24 33;       /* #111821 */
+  --side: 14 20 27;      /* #0E141B */
+  --card: 21 30 41;      /* #151E29 */
+  --hover: 28 39 53;
+  --line: 39 50 65;      /* #273241 */
+  --fg: 232 237 243;     /* #E8EDF3 */
+  --mute: 137 149 165;   /* #8995A5 */
+  --faint: 92 104 120;
+  --accent: 77 155 255;  /* #4D9BFF */
+  --pos: 40 197 138;     /* #28C58A */
+  --neg: 240 107 112;    /* #F06B70 */
+  --warn: 232 180 90;    /* #E8B45A */
+  color-scheme: dark;
+}
+.light {
+  --bg: 246 247 249;
+  --bg2: 255 255 255;
+  --side: 241 243 246;
+  --card: 255 255 255;
+  --hover: 236 239 243;
+  --line: 219 224 231;
+  --fg: 17 24 33;
+  --mute: 87 98 114;
+  --faint: 140 150 163;
+  --accent: 29 108 224;
+  --pos: 14 140 92;
+  --neg: 204 62 68;
+  --warn: 168 112 14;
+  color-scheme: light;
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-bg text-fg font-sans text-base antialiased;
+  font-feature-settings: "cv11", "ss01";
+}
+.num, .font-mono { font-variant-numeric: tabular-nums; }
+.num { @apply font-mono; letter-spacing: -0.01em; }
+::selection { background: rgb(var(--accent) / 0.35); }
+*:focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 1px; border-radius: 4px; }
+
+/* scrollbars */
+* { scrollbar-width: thin; scrollbar-color: rgb(var(--line)) transparent; }
+*::-webkit-scrollbar { width: 9px; height: 9px; }
+*::-webkit-scrollbar-thumb { background: rgb(var(--line)); border-radius: 6px; border: 2px solid transparent; background-clip: padding-box; }
+
+[hidden] { display: none !important; }
+
+@layer components {
+  .panel { @apply bg-card border border-line rounded-lg; }
+  .panel-h { @apply flex items-center justify-between gap-3 px-4 h-11 border-b border-line; }
+  .panel-t { @apply text-sm font-semibold text-fg tracking-tight; }
+  .label { @apply text-2xs uppercase tracking-[0.06em] text-mute font-medium; }
+  .btn { @apply inline-flex items-center justify-center gap-1.5 h-8 px-3 rounded-md text-sm font-medium border border-line bg-bg2 text-fg hover:bg-hover transition-colors disabled:opacity-40 disabled:pointer-events-none whitespace-nowrap; }
+  .btn-primary { @apply bg-accent border-accent text-white hover:bg-accent/90; }
+  .btn-ghost { @apply border-transparent bg-transparent hover:bg-hover; }
+  .btn-sm { @apply h-7 px-2 text-xs; }
+  .btn-icon { @apply w-8 px-0; }
+  .input { @apply h-8 w-full rounded-md border border-line bg-bg2 px-2.5 text-sm text-fg placeholder:text-faint focus:outline-none focus:border-accent; }
+  .chip { @apply inline-flex items-center gap-1 h-5 px-1.5 rounded text-2xs font-medium border whitespace-nowrap; }
+  .tab { @apply h-10 px-3 text-sm text-mute border-b-2 border-transparent hover:text-fg whitespace-nowrap; }
+  .tab-on { @apply text-fg border-accent; }
+  .dt { @apply w-full text-sm border-collapse; }
+  .dt th { @apply text-left text-2xs uppercase tracking-[0.05em] text-mute font-medium px-3 h-8 border-b border-line bg-bg2 whitespace-nowrap sticky top-0 z-[1]; }
+  .dt td { @apply px-3 h-9 border-b border-line/70 align-middle; }
+  .dt tr:hover td { @apply bg-hover/60; }
+  .kv { @apply grid grid-cols-[minmax(120px,38%)_1fr] gap-x-4 gap-y-2 text-sm; }
+  .kv dt { @apply text-mute; }
+  .kv dd { @apply text-fg min-w-0 break-words; }
+  .link { @apply text-accent hover:underline underline-offset-2; }
+}
+
+.recharts-cartesian-axis-tick-value { font-family: "IBM Plex Mono", monospace; font-size: 10.5px; fill: rgb(var(--mute)); }
+.recharts-tooltip-wrapper { outline: none; }
+.recharts-surface:focus { outline: none; }
+
+@keyframes shimmer { 0% { background-position: -400px 0 } 100% { background-position: 400px 0 } }
+.skeleton { background: linear-gradient(90deg, rgb(var(--hover)) 0px, rgb(var(--line)) 80px, rgb(var(--hover)) 160px); background-size: 800px 100%; animation: shimmer 1.4s linear infinite; border-radius: 4px; }
+
+@media print {
+  aside, header, .no-print { display: none !important; }
+  body { background: white; color: black; }
+}
