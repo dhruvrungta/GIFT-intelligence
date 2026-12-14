@@ -3,6 +3,24 @@
   "version": "2.0.0",
   "private": true,
   "description": "GIFT Intelligence: institutional research platform for GIFT City (IFSC) funds. Real register and research data only.",
+  "author": "Dhruv Rungta",
+  "license": "MIT",
+  "homepage": "https://claude.ai/artifact/GM2DdCrd3KADoEzX9SzuV1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhruvrungta/GIFT-intelligence.git"
+  },
+  "keywords": [
+    "gift-city",
+    "ifsc",
+    "funds",
+    "investment-research",
+    "react",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "scripts": {
     "data": "python3 scripts/build_dataset.py",
